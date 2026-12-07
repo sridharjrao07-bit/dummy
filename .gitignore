@@ -1,0 +1,17 @@
+target/
+.tools/
+.m2repo/
+.env
+config.properties
+src/main/resources/config.properties
+.idea/
+*.iml
+.vscode/
+*.log
+
+.venv*/
+__pycache__/
+*.py[cod]
+/outputs/smoke_recheck/
+/outputs/random_forest.joblib
+/outputs/real/random_forest.joblib
